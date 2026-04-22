@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Volume Booster</string>
+
+    <!-- UI Labels -->
+    <string name="amplification_active">🔊 Amplificación ACTIVA</string>
+    <string name="amplification_inactive">🔇 Amplificación INACTIVA</string>
+    <string name="gain_format">+%.1f dB</string>
+    <string name="amplification_label">Nivel de Amplificación</string>
+    <string name="system_volume_label">Volumen del Sistema</string>
+    <string name="reset_button">Reiniciar</string>
+    <string name="status_label">Estado</string>
+
+    <!-- Messages -->
+    <string name="amplification_activated">Amplificación activada</string>
+    <string name="amplification_deactivated">Amplificación desactivada</string>
+    <string name="volume_reset">Volumen reseteado</string>
+
+    <!-- Service Notifications -->
+    <string name="service_title_active">Volume Booster activo</string>
+    <string name="service_title_error">Volume Booster - Error</string>
+    <string name="notification_amplification_format">Amplificación: +%.1f dB</string>
+    <string name="service_channel_name">Volume Booster</string>
+    <string name="service_channel_description">Servicio de amplificación de volumen</string>
+
+    <!-- Error Messages -->
+    <string name="error_unexpected">Error inesperado</string>
+    <string name="error_starting_app">Error al iniciar la app</string>
+    <string name="error_adjusting_system_volume">Error ajustando volumen del sistema:</string>
+    <string name="error_changing_volume">No se pudo cambiar el volumen:</string>
+    <string name="error_toggle">Error en toggle:</string>
+    <string name="error_changing_state">Error al cambiar estado:</string>
+    <string name="error_reset">Error al resetear:</string>
+    <string name="error_reading_system_volume">No se pudo leer el volumen del sistema:</string>
+    <string name="error_showing_dialog">No se pudo mostrar el diálogo de error</string>
+    <string name="error_starting_service">No se pudo iniciar el servicio:</string>
+    <string name="error_stopping_service">No se pudo detener el servicio:</string>
+    <string name="error_sending_gain">Error enviando ganancia:</string>
+    <string name="error_dialog_prefix">⚠ </string>
+    <string name="inline_error_prefix">⚠ </string>
+    <string name="unknown_action">Acción desconocida:</string>
+
+    <!-- Dialog Buttons -->
+    <string name="button_close">Cerrar</string>
+    <string name="button_deactivate_boost">Desactivar amplificación</string>
+</resources>

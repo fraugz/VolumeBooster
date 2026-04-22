@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Volume Booster</string>
+
+    <!-- UI Labels -->
+    <string name="amplification_active">🔊 Amplification ACTIVE</string>
+    <string name="amplification_inactive">🔇 Amplification INACTIVE</string>
+    <string name="gain_format">+%.1f dB</string>
+    <string name="amplification_label">Amplification Level</string>
+    <string name="system_volume_label">System Volume</string>
+    <string name="reset_button">Reset</string>
+    <string name="status_label">Status</string>
+
+    <!-- Messages -->
+    <string name="amplification_activated">Amplification activated</string>
+    <string name="amplification_deactivated">Amplification deactivated</string>
+    <string name="volume_reset">Volume reset</string>
+
+    <!-- Service Notifications -->
+    <string name="service_title_active">Volume Booster active</string>
+    <string name="service_title_error">Volume Booster - Error</string>
+    <string name="notification_amplification_format">Amplification: +%.1f dB</string>
+    <string name="service_channel_name">Volume Booster</string>
+    <string name="service_channel_description">Volume amplification service</string>
+
+    <!-- Error Messages -->
+    <string name="error_unexpected">Unexpected error</string>
+    <string name="error_starting_app">Error starting app</string>
+    <string name="error_adjusting_system_volume">Error adjusting system volume:</string>
+    <string name="error_changing_volume">Could not change volume:</string>
+    <string name="error_toggle">Error in toggle:</string>
+    <string name="error_changing_state">Error changing state:</string>
+    <string name="error_reset">Error resetting:</string>
+    <string name="error_reading_system_volume">Could not read system volume:</string>
+    <string name="error_showing_dialog">Could not show error dialog</string>
+    <string name="error_starting_service">Could not start service:</string>
+    <string name="error_stopping_service">Could not stop service:</string>
+    <string name="error_sending_gain">Error sending gain:</string>
+    <string name="error_dialog_prefix">⚠ </string>
+    <string name="inline_error_prefix">⚠ </string>
+    <string name="unknown_action">Unknown action:</string>
+
+    <!-- Dialog Buttons -->
+    <string name="button_close">Close</string>
+    <string name="button_deactivate_boost">Deactivate boost</string>
+</resources>

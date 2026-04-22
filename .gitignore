@@ -1,0 +1,22 @@
+# Gradle files
+.gradle/
+build/
+*.apk
+*.aar
+
+# IDE files
+.idea/
+*.iml
+*.iws
+*.ipr
+.DS_Store
+
+# Local properties
+local.properties
+
+# Lint
+lint-results*
+lint-report*
+
+# Build outputs
+app/build/
