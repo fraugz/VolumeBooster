@@ -3,7 +3,7 @@
 > A lightweight Android audio amplification tool with real-time system volume control and bilingual UI.
 
 [![Release](https://img.shields.io/github/v/release/fraugz/VolumeBooster)](https://github.com/fraugz/VolumeBooster/releases/latest)
-[![Android](https://img.shields.io/badge/Android-5.0%2B-green)](https://github.com/fraugz/VolumeBooster/releases/latest)
+[![Android](https://img.shields.io/badge/Android-6.0%2B-green)](https://github.com/fraugz/VolumeBooster/releases/latest)
 [![License](https://img.shields.io/github/license/fraugz/VolumeBooster)](LICENSE)
 [![Language](https://img.shields.io/badge/language-Java-orange)](https://github.com/fraugz/VolumeBooster/search?l=java)
 
@@ -24,7 +24,7 @@
 - 🎯 **Foreground Service**: Runs in background with low-profile notification
 - ⚡ **Lightweight**: Minimal battery impact, efficient audio processing
 - 💾 **Persistent Settings**: Remembers your gain preference
-- 📱 **Minimum Android 5.0 (API 21)**
+- 📱 **Minimum Android 6.0 (API 23)**
 
 ---
 
@@ -51,7 +51,7 @@ All UI strings are fully translated and stored in resource files (`values/` and 
 1. Clone the repository.
 2. Open the project in Android Studio.
 3. Wait for Gradle sync to complete.
-4. Run on a device or emulator (API 21+).
+4. Run on a device or emulator (API 23+).
 
 ### Command line
 
@@ -61,7 +61,7 @@ All UI strings are fully translated and stored in resource files (`values/` and 
 
 Output: `app/build/outputs/apk/debug/app-debug.apk`
 
-**Requirements:** JDK 8+, Android SDK 34.
+**Requirements:** JDK 17+, Android SDK 34.
 
 ---
 
@@ -104,6 +104,12 @@ Found a bug or have suggestions? Reach out:
 
 - **MainActivity** — UI, settings, and service control
 - **VolumeBoostService** — Foreground service managing audio amplification
+
+---
+
+## Versions & changelog
+- **v1.0.1** — Amplification now starts on Android 14 and later: the foreground service declares the media playback permission it needs. New Stop button in the notification. Moving the amplification bar changes the level without restarting the audio effect. If amplification cannot start, the app shows the reason instead of switching off silently, and "Amplification activated" appears only once it is really on. Rotating the screen or reopening the app no longer restarts amplification, tapping the notification no longer opens a second copy of the screen, and an unexpected error no longer leaves the app frozen. Requires Android 6.0 or later (was 5.0). Signed with a release key: uninstall v1.0.0 before installing.
+- **v1.0.0** — First release: adjustable amplification (0-20 dB), system volume control, English and Spanish UI, foreground service with notification, persistent settings.
 
 ---
 

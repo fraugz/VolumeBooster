@@ -1,37 +1,23 @@
-# Release v1.0.0 - Volume Booster
+# Release v1.0.1 - Volume Booster
 
-## 🎉 Features
+## What's new
 
-- ✅ **Adjustable Audio Amplification**: 0-20 dB gain control
-- ✅ **System Volume Control**: Integrated device volume adjustment
-- ✅ **Multi-Language Support**: Automatic English/Spanish detection
-- ✅ **Foreground Service**: Persistent background operation
-- ✅ **Persistent Settings**: Saves user preferences
-- ✅ **Professional UI**: Clean Material Design interface
+- **Stop button in the notification.** You can turn amplification off from the notification without opening the app.
+- **Clear errors.** If amplification cannot start on your device, the app now shows the reason instead of switching off silently. "Amplification activated" appears only once it is really on.
 
-## 🚀 Installation
+## Fixes
 
-1. Download `app-debug.apk` from this release
-2. Enable "Unknown Sources" in Settings > Security
-3. Open the APK and install
-4. Requires Android 5.0 (API 21) or higher
+- Android 14 and later: amplification now starts. The foreground service was missing the media playback permission those versions require.
+- Moving the amplification bar changes the level without restarting the audio effect on every step.
+- Rotating the screen or reopening the app no longer restarts amplification.
+- Tapping the notification no longer opens a second copy of the screen.
+- The screen now reflects that amplification stopped when it is stopped from the notification or by an error.
+- An unexpected error no longer leaves the app frozen.
 
-## 📝 Localization
+## Before you install
 
-- **English** - Default language
-- **Spanish** - Auto-detected when device language is Spanish
-
-## 🔧 Technical Details
-
-- Built with Android SDK 34
-- Min API 21 (Android 5.0)
-- Target API 34 (Android 14)
-- Uses LoudnessEnhancer audio effect
-
-## 🙏 Credits
-
-First stable release with multi-language support and professional documentation.
-
-## 📄 License
+- Requires Android 6.0 or later (v1.0.0 accepted Android 5.0).
+- This version is signed with a new release key. If you have v1.0.0 installed, uninstall it first: Android will not install v1.0.1 over it.
+## License
 
 MIT License - See LICENSE for details

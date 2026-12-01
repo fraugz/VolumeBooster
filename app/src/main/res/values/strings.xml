@@ -2,6 +2,10 @@
 <resources>
     <string name="app_name">Volume Booster</string>
 
+    <!-- Home -->
+    <string name="home_title">🔊 Volume Booster</string>
+    <string name="home_subtitle">System audio amplifier</string>
+
     <!-- UI Labels -->
     <string name="amplification_active">🔊 Amplification ACTIVE</string>
     <string name="amplification_inactive">🔇 Amplification INACTIVE</string>
@@ -10,21 +14,36 @@
     <string name="system_volume_label">System Volume</string>
     <string name="reset_button">Reset</string>
     <string name="status_label">Status</string>
+    <string name="system_volume_title">🔉 System volume</string>
+    <string name="amplification_title">📈 Amplification level</string>
+    <string name="percent_zero">0%</string>
+    <string name="percent_hundred">100%</string>
+    <string name="db_zero">0 dB</string>
+    <string name="db_max">+20 dB</string>
+    <string name="system_volume_format">&#x1F509; System volume: %s</string>
+    <string name="toggle_enable">ACTIVATE</string>
+    <string name="toggle_disable">DISABLE</string>
+    <string name="stop_boost_button">STOP BOOST</string>
+    <string name="high_gain_warning">⚠️ Very high levels can distort audio or damage speakers.</string>
 
     <!-- Messages -->
     <string name="amplification_activated">Amplification activated</string>
     <string name="amplification_deactivated">Amplification deactivated</string>
     <string name="volume_reset">Volume reset</string>
+    <string name="boost_stopped">Boost stopped</string>
+    <string name="boost_already_stopped">Boost is already stopped</string>
+    <string name="system_volume_required_for_boost" formatted="false">Set system volume to 100% before enabling boost.</string>
 
     <!-- Service Notifications -->
-    <string name="service_title_active">Volume Booster active</string>
-    <string name="service_title_error">Volume Booster - Error</string>
-    <string name="notification_amplification_format">Amplification: +%.1f dB</string>
+    <string name="service_title_active">Volume Booster</string>
+    <string name="service_title_error">Volume Booster &#x2013; Error</string>
+    <string name="notification_amplification_format">Boosting audio &#183; +%.1f dB active</string>
+    <string name="notification_action_stop">Stop</string>
     <string name="service_channel_name">Volume Booster</string>
     <string name="service_channel_description">Volume amplification service</string>
 
     <!-- Error Messages -->
-    <string name="error_unexpected">Unexpected error</string>
+    <string name="error_boost_unsupported">Audio amplification is not available on this device.</string>
     <string name="error_starting_app">Error starting app</string>
     <string name="error_adjusting_system_volume">Error adjusting system volume:</string>
     <string name="error_changing_volume">Could not change volume:</string>

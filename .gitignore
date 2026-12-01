@@ -20,3 +20,6 @@ lint-report*
 
 # Build outputs
 app/build/
+
+# Release assets (binaries for GitHub Releases)
+release-assets/
